@@ -698,7 +698,7 @@ Ao ser aceito pela professora Lyrene Fernandes, direcionei meu projeto para a á
 
 Ciente de que práticas de engenharia de software são frequentemente negligenciadas no desenvolvimento de jogos, conduzi
 uma revisão sistemática sobre as causas e soluções para problemas de qualidade de código nessa indústria
-\citep{Silva2026spaghetti}. Os resultados indicaram o uso ampliado de testes automatizados como um caminho promissor.
+\citep{silva2026untangling}. Os resultados indicaram o uso ampliado de testes automatizados como um caminho promissor.
 Para aprofundar o diagnóstico, realizei um levantamento de campo junto ao coletivo de desenvolvedores PONG-RN,
 participando de reuniões e entrevistas, além de uma pesquisa online com a comunidade global de desenvolvedores
 (aprovada pelo Comitê de Ética sob o CAAE 91417425.1.0000.5537), que obteve 235 participações e 231 respostas válidas
@@ -708,7 +708,7 @@ voluntário em dois projetos internos da empresa potiguar DeadPixel.
 A partir desse diagnóstico, direcionei minha pesquisa para o uso de IAs generativas (LLMs) no apoio à criação de testes
 automatizados para jogos digitais. Inicialmente, avaliei a viabilidade de diferentes modelos na geração de testes
 unitários em Java, replicando e expandindo o estudo de \citet{Yuan2023} com modelos de menor porte (SLMs) capazes de
-executar em computadores pessoais. Os resultados, publicados no SBES 2025, demonstraram que modelos compactos alcançam
+executar em computadores pessoais. Os resultados, publicados no SBES 2025~\cite{silva2025llms}, demonstraram que modelos compactos alcançam
 cobertura comparável e desempenho superior em testes de mutação frente a modelos maiores. Essa descoberta ganhou destaque
 no portal da UFRN\footnote{Notícia no portal da UFRN: \url{https://www.ufrn.br/imprensa/reportagens-e-saberes/106116/menos-e-mais}}
 e originou uma extensão com avaliação qualitativa junto a usuários sobre legibilidade e utilidade dos testes,
@@ -732,19 +732,14 @@ estudantes experimentem conceitos diretamente sem esbarrar logo de início em co
 \chapter{Projeto de Atuação Profissional}
 \label{cap_proje}
 
-\begin{summarybox}[frametitle=\faCheckCircle{}\quad Síntese das Metas de Atuação no IMD]
-  \begin{itemize}
-    \item \textbf{Ensino e Prática:} Formação sólida nos fundamentos de PLN e Computação Cognitiva, com roteiros laboratoriais,
-    \textit{notebooks} interativos (como Google Colab e afins) e projetos integradores voltados ao ensino técnico e à graduação.
-    \item \textbf{Inovação em EaD:} Produção de materiais audiovisuais, objetos digitais interativos, jogos educativos e
-    apoio técnico ao uso de ambientes virtuais de aprendizagem (Moodle).
-    \item \textbf{Pesquisa em IA Responsável:} Estudo e ajuste fino de SLMs para execução local e computação de borda,
-    priorizando baixo consumo energético, privacidade e uso acessível.
-    \item \textbf{Extensão e Mercado:} Apoio ao Projeto Metrópole IA 360, difusão da IA em diferentes áreas e apoio técnico
-    para uso seguro de IA em iniciativas e empresas locais.
-    \item \textbf{Infraestrutura e Orientação:} Apoio ao uso prático do NPAD, além da orientação de projetos técnicos,
-    iniciação científica e trabalhos de conclusão de curso.
-  \end{itemize}
+\begin{summarybox}[frametitle=\faInfoCircle{}\quad Resumo do Plano de Atuação no IMD]
+  \begin{datelist}
+    \textbf{Ensino} & Aulas práticas com \textit{notebooks} (Google Colab e afins), aplicações \textit{web}, roteiros e projetos integradores \\
+    \textbf{EaD e AVAs} & Materiais didáticos digitais, objetos interativos, jogos educativos e apoio ao Moodle \\
+    \textbf{Pesquisa} & Inteligência Artificial Responsável, modelos compactos (SLMs), execução local e \textit{edge computing} \\
+    \textbf{Extensão} & Apoio ao Projeto Metrópole IA 360, difusão de IA e suporte a iniciativas/empresas locais \\
+    \textbf{Infraestrutura} & Uso prático do NPAD e orientação de alunos em projetos e trabalhos acadêmicos \\
+  \end{datelist}
 \end{summarybox}
 
 Meu objetivo, ao ingressar como docente no Instituto Metrópole Digital (IMD), é integrar profundamente a teoria à prática,
@@ -759,24 +754,19 @@ modelos de forma imediata, reservando o uso da infraestrutura do Núcleo de Proc
 projetos práticos em que os alunos avancem para execuções locais e entendam as otimizações e particularidades exigidas pelo hardware.
 
 No âmbito da Educação a Distância (EaD) e do ensino híbrido, minha experiência prévia na SEDIS/UFRN permitirá colaborar
-não apenas na produção e atualização contínua de materiais didáticos, mas também na operacionalização tecnológica dos
-ambientes virtuais de aprendizagem. Pretendo aplicar minha vivência na gestão de plataformas Moodle, em padrões de
-interoperabilidade e no desenvolvimento de jogos digitais para criar objetos de aprendizagem interativos, roteiros de
-laboratório e trilhas formativas divertidas e educativas.
+não apenas na produção e atualização contínua de materiais didáticos, mas também no uso prático de ambientes virtuais
+de aprendizagem. Pretendo aplicar minha vivência com o Moodle, padrões de interoperabilidade e desenvolvimento de jogos
+para criar objetos de aprendizagem interativos, roteiros de laboratório e trilhas formativas acessíveis.
 
-Na pesquisa aplicada e na extensão, meu foco será a Inteligência Artificial Responsável, sustentável e acessível.
-Dedicar-me-ei ao estudo e à destilação de modelos compactos (\textit{Small Language Models} -- SLMs) capazes de operar
-em hardware pessoal e computação de borda (\textit{edge computing}), reduzindo custos e o impacto ambiental.
-Paralelamente, pretendo expandir ações de extensão para áreas diversas e apoiar pequenas empresas e \textit{startups}
-locais a integrarem soluções de IA em seus produtos de forma segura. Esse suporte envolverá desde a escolha arquitetural
-até a implementação de modelos específicos de filtragem (\textit{guardrails}), testes automatizados e métricas para
-garantir a segurança operacional e a mitigação de saídas indesejadas, devidamente configurados em uma esteira de
-integração e entrega contínua seguindo os princípios de MLOps.
+Na pesquisa aplicada e na extensão, meu foco será a Inteligência Artificial Responsável, com atenção a eficiência,
+privacidade e acessibilidade. Pretendo estudar e ajustar modelos compactos (\textit{Small Language Models} -- SLMs)
+capazes de rodar em hardware pessoal e computação de borda (\textit{edge computing}), reduzindo custos e consumo de
+recursos. Também quero apoiar ações de extensão e iniciativas locais no uso seguro de IA, envolvendo escolha de
+arquitetura, testes, \textit{guardrails} e rotinas básicas de acompanhamento e atualização contínua.
 
-Por fim, com meu histórico em administração de infraestrutura e computação em nuvem, espero contribuir diretamente para a
-expansão e o fortalecimento do Projeto Metrópole IA 360 em sinergia com o NPAD. Quero atuar como um facilitador técnico,
-auxiliando estudantes e pesquisadores a configurarem ambientes e explorarem todo o potencial computacional disponível na
-instituição — replicando o fluxo de trabalho de alto desempenho que utilizei durante o meu doutorado.
+Por fim, com minha experiência em infraestrutura e sistemas, espero contribuir com o Projeto Metrópole IA 360 e com
+o uso do NPAD. Quero ajudar estudantes e colegas a configurar ambientes e aproveitar os recursos computacionais disponíveis
+de forma prática, partindo do fluxo de trabalho que venho utilizando no doutorado.
 
 
 
