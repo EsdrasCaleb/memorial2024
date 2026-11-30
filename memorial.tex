@@ -659,12 +659,25 @@ palestras e exposições de conscientização. Ao dar essas palestras, senti o d
 docente, por gostar de ajudar as pessoas a aprender. Por isso, comecei a escrever projetos para o doutorado, me
 inscrevendo em 2023 e sendo aceito no doutorado em 2024 no Programa de Pós-Graduação em Sistemas e Computação (PPgSC/UFRN).
 
+Antes de iniciar meu doutorado, eu estava ajudando a SEDIS e a CAPES em um projeto para auxiliar no monitoramento de
+alunos no ensino a distância, a fim de reduzir a evasão e apoiar o ensino\footnote{Notícia disponível
+em: \url{https://www.udesc.br/cav/noticia/udesc_integra_projeto-piloto_da_capes_para_monitorar_cursos_ofertados_no_sistema_uab}}.
+
 
 
 
 %==============================================================================
 \chapter{Pesquisa Atual no Doutorado}
 \label{cap_pesquisa}
+
+\begin{summarybox}[frametitle=\faInfoCircle{}\quad Resumo da Atuação Profissional]
+  \begin{datelist}
+    2024 & Início do Doutorado e Pesquisa \\
+    2025 & Artigo Publicado no Simpósio Brasileiro de Engenharia de Software (SBES) \\
+    2026 & Artigo Publicado na IEEE Conference on Games (CoG)
+  \end{datelist}
+\end{summarybox}
+
 Não esperava ficar tanto tempo distante da academia e da publicação. No entanto, meu envolvimento com projetos, aliado
 à falta de foco e maturidade na época, contribuiu para isso.
 Após a pandemia de COVID-19, em 2020-2021, realizei uma reavaliação da minha vida e dos meus objetivos profissionais.
@@ -675,55 +688,81 @@ Inicialmente, meu plano era iniciar uma linha de pesquisa em jogos digitais apli
 adquiri em sistemas de aprendizado e jogos, desenvolvi um plugin para integrar a engine Godot ao SCORM~\cite{godot_scorm}.
 Ao ser aceito pela professora Lyrene Fernandes, direcionei meu projeto para a área de Engenharia de Software.
 
-Atualmente, o projeto tem evoluído para o uso de IAs generativas no auxílio à criação de testes em jogos digitais.
-Aprendendo com minha trajetória, tenho me dedicado mais à escrita, tendo já produzido três artigos e enviado dois para
-publicação. Infelizmente, nenhum dos artigos foi aceito até o momento. Um deles foi crucial para a escolha do tema atual,
-pois realizei uma revisão sistemática sobre CodeSmells em projetos de jogos, abordando suas causas e soluções. Percebi
-que o uso de testes poderia ser uma resposta para os problemas derivados da baixa qualidade de código nesse campo.
+Sabendo como a engenharia de software é meio negligenciada nos jogos, eu fiz uma revisão sistemática sobre causas e
+soluções para a qualidade de código em jogos~\cite{silva2026untangling}. Minhas descobertas me levaram a considerar
+como uma boa solução para a qualidade dos projetos em jogos o maior uso de testes automatizados. Para entender melhor o
+problema, eu fiz uma pesquisa de campo no coletivo de desenvolvedores PONG-RN participando de reuniões e conversando com
+desenvolvedores. Também  fiz uma pesquisa online com a comunidade mundial de desenvolvedores aprovada pelo comitê de ética
+sob o CAAE 91417425.1.0000.5537, onde analisei o uso de práticas de engenharia de software e como
+os desenvolvedores testam os jogos e como usam testes automatizados; 235 pessoas participaram, rendendo 231 respostas válidas.
+Por fim eu participei como voluntário na empresa potiguar DeadPixel e participei de dois projetos internos.
 
-Durante o doutorado, tive a oportunidade de aprofundar meus conhecimentos em Inteligência Artificial. Escrevi um artigo
-(não aceito) para o ENIAC, explorando o uso de modelos para prever o número de citações em um artigo com base no Google
-Trends.
+Por isso meu projeto envolve o uso de IAs generativas (LLMs) no auxílio à criação de testes automatizados em jogos digitais.
+Inicialmente fiz um artigo testando a viabilidade de diferentes modelos para geração de testes unitários em Java, uma
+aplicação do artigo de~\cite{yuan2023no} com diferentes modelos, inclusive SLMs capazes de rodar em computadores pessoais.
+Os resultados foram impressionantes ao mostrarem que modelos menores conseguem gerar tantos testes e se saem até melhor
+nos testes de mutação que os modelos maiores. O que levou a uma extensão deste artigo que acabou de ser aprovada no IEEE
+Access, onde eu faço um teste com usuários para eles validarem os testes e dizerem se os usariam ou se eles são de fácil leitura.
+Esse trabalho também ganhou manchetes na UFRN, onde destacaram como o uso de IAs de menor porte pode ser
+útil~\footnote{Notícia no portal da UFRN: \url{https://www.ufrn.br/imprensa/reportagens-e-saberes/106116/menos-e-mais}}.
 
-Esse aprendizado evoluiu rapidamente, levando à criação de um projeto de código aberto para facilitar a elaboração de
-revisões sistemáticas, utilizando IAs para classificação de textos. O projeto possui uma versão em
-Python~\cite{sistematicreviem} e uma versão web acessível \href{https://esdrascaleb.github.io/websm/}{aqui}.
-
-Atualmente, tenho trabalhado no código do ChatTester~\cite{yuan2023no}, com o objetivo de criar um sistema automatizado
-para a geração de testes com correção de código, utilizando autocorreção de prompts.
-
+Posteriormente me dediquei a aplicar este conhecimento na área de jogos, criando um framework para geração de testes
+unitários em jogos e implementando-o na Unity como um plugin~\cite{caleb2026laundryndishes}. A primeira versão do plugin apenas validou a ideia com
+uma nova melhoria e rendeu o artigo na conferência internacional da IEEE em jogos~\cite{silva2026llmbased}.
+No momento estou em vias de me qualificar enquanto preparo a versão final do framework e realizo um teste de ablação com
+ele, onde irei determinar como cada nova etapa na geração de testes influencia a qualidade final do teste, o que pode ser
+útil a trabalhos futuros que queiram usar a mesma abordagem ou parte dela. Também pretendo gravar todos os prompts para
+fazer o ajuste de um modelo menor ou a destilação de um modelo maior a fim de obter um SLM capaz de criar testes unitários
+para jogos.
 
 
 \chapter{Projeto de Atuação Profissional}
 \label{cap_proje}
 
-Além de ministrar aulas, pretendo desenvolver projetos com IA para auxiliar startups e empresas júnior da cidade na
-implementação de modelos generativos em seus serviços e produtos. O objetivo é ensinar estratégias para o uso de IAs
-quantizadas e de baixo custo operacional, permitindo a implementação diretamente no cliente e, assim, reduzindo os
-custos para as startups, especialmente as empresas do Parque Tecnológico do IMD.
+Meu objetivo, ao ingressar como docente no Instituto Metrópole Digital (IMD), é integrar profundamente a teoria à prática,
+apresentando aos estudantes os fundamentos que originaram as Inteligências Artificiais Generativas.
+Pretendo formar profissionais críticos, capazes de compreender que nem todo problema demanda o uso de grandes modelos de linguagem (LLMs).
+Para isso, buscarei capacitar os alunos no domínio do Processamento de Linguagem Natural (PLN),
+na escolha e no treinamento de redes neurais e modelos menores e especializados para tarefas específicas,
+além de incentivá-los a utilizar a infraestrutura do Núcleo de Processamento de Alto Desempenho (NPAD) em projetos práticos e integradores.
 
-Também planejo iniciar projetos piloto para o uso de IA em diversas áreas:
+No âmbito da Educação a Distância (EaD) e do ensino híbrido, minha experiência prévia na SEDIS/UFRN permitirá colaborar
+não apenas na produção e atualização contínua de materiais didáticos, mas também na operacionalização tecnológica dos
+ambientes virtuais de aprendizagem. Pretendo aplicar minha vivência na gestão de plataformas Moodle, em padrões de
+interoperabilidade e no desenvolvimento de jogos digitais para criar objetos de aprendizagem interativos, roteiros de
+laboratório e trilhas formativas divertidas e educativas.
 
-\textbf{Inclusão Digital para Idosos}: Ajudar idosos a navegar no ambiente digital com segurança, por meio de cursos
-voltados ao uso de assistentes virtuais. O intuito é reduzir sua vulnerabilidade a informações falsas e promover sua
-inclusão digital.
+Na pesquisa aplicada e na extensão, meu foco será a Inteligência Artificial Responsável, sustentável e acessível.
+Dedicar-me-ei ao estudo e à destilação de modelos compactos (\textit{Small Language Models} -- SLMs) capazes de operar
+em hardware pessoal e computação de borda (\textit{edge computing}), reduzindo custos e o impacto ambiental.
+Paralelamente, pretendo expandir ações de extensão para áreas diversas e apoiar pequenas empresas e \textit{startups}
+locais a integrarem soluções de IA em seus produtos de forma segura. Esse suporte envolverá desde a escolha arquitetural
+até a implementação de modelos específicos de filtragem (\textit{guardrails}), testes automatizados e métricas para
+garantir a segurança operacional e a mitigação de saídas indesejadas. Efetivamente configurados em uma aplicação de
+integração e revisão continua seugindo os principios da MLOPs.
 
-\textbf{Tutoria Virtual para Estudantes}: Implementar pipelines de modelos para criar tutores virtuais que forneçam
-suporte personalizado aos alunos em disciplinas específicas, ajudando a melhorar o desempenho acadêmico e a reduzir
-a carga de trabalho dos professores.
+Por fim, com meu histórico em administração de infraestrutura e computação em nuvem, espero contribuir diretamente para a
+expansão e o fortalecimento do Projeto Metrópole IA 360 em sinergia com o NPAD. Quero atuar como um facilitador técnico,
+auxiliando estudantes e pesquisadores a configurarem ambientes e explorarem todo o potencial computacional disponível na
+instituição — replicando o fluxo de trabalho de alto desempenho que utilizei durante o meu doutorado.
 
-\textbf{Secretários Virtuais Acadêmicos}: Desenvolver secretários virtuais para simplificar processos acadêmicos,
-facilitando a vida dos alunos e aumentando a eficiência dos servidores.
+\vspace{0.5cm}
 
-\textbf{Gestão Inteligente de Energia e Resíduos}: Implementar modelos inteligentes para otimizar o uso de energia no
-campus, alertando sobre luzes ou ar-condicionado deixados ligados em salas, e para uma coleta eficiente de lixo, com
-notificações automáticas para agilizar o recolhimento.
+\begin{summarybox}[frametitle=\faCheckCircle{}\quad Síntese das Metas de Atuação no IMD]
+  \begin{itemize}
+    \item \textbf{Ensino e Prática:} Formação sólida nos fundamentos de PLN e Computação Cognitiva, com roteiros laboratoriais,
+    notebooks interativos e projetos integradores focados em eficiência e escolha adequada de modelos.
+    \item \textbf{Inovação em EaD:} Produção de materiais audiovisuais, objetos digitais interativos, jogos educativos e
+    suporte técnico à gestão de ambientes virtuais (Moodle).
+    \item \textbf{Pesquisa em IA Responsável:} Desenvolvimento e ajuste fino de SLMs para computação de borda, p
+    riorizando baixo consumo energético, privacidade e democratização do acesso.
+    \item \textbf{Extensão e Mercado:} Apoio ao Projeto Metrópole IA 360, difusão da IA para áreas multidisciplinares e
+    consultoria tecnológica para implantação segura de IA em empresas locais.
+    \item \textbf{Infraestrutura e Orientação:} Capacitação de alunos e pesquisadores no uso eficiente do NPAD, além da
+    orientação de projetos técnicos, iniciação científica e trabalhos de conclusão de curso.
+  \end{itemize}
+\end{summarybox}
 
-\textbf{Apoio à Acessibilidade}: Auxiliar no desenvolvimento de soluções que promovam a acessibilidade, como cães-guia
-virtuais para pessoas com deficiência visual, leitores de Libras mais avançados para deficientes auditivos e assistentes
-para pessoas com dificuldade de socialização.
-
-Espero alinhar os ideais do IA360 com esses projetos e estar aberto a contribuir em outras iniciativas, conforme necessário.
 
 
 
@@ -740,13 +779,20 @@ Minha motivação para atuar no IMD está diretamente ligada ao potencial de imp
 profissionais, bem como à oportunidade de desenvolver soluções práticas para desafios reais. Acredito que minha
 experiência em áreas como sistemas interativos, ensino a distância e inteligência artificial, aliada ao meu
 comprometimento com a inclusão digital e acessibilidade, me permitirá agregar valor ao Instituto e contribuir para o
-sucesso de iniciativas como o IA360.
+sucesso de iniciativas como o Projeto Metrópole IA 360.
 
 Estou determinado a continuar expandindo meu conhecimento e promovendo inovações que transcendam a academia, criando
 um impacto duradouro na indústria, na sociedade e no ambiente educacional. Este memorial reflete não apenas o percurso
 que me trouxe até aqui, mas também minha visão de futuro, com o desejo de gerar um impacto positivo no ensino e
 fortalecer a comunidade acadêmica.
 
+\section*{Nota de Transparência e Autoria}
+
+A estrutura visual e o código-fonte em \LaTeX{} deste memorial foram baseados no modelo aberto disponibilizado pelo
+Prof. Dr. Leonardo Uieda\footnote{Modelo disponível em: \url{https://github.com/leouieda/memorial}}.
+Em consonância com as boas práticas de Inteligência Artificial Responsável, declaro que utilizei o modelo de linguagem
+Gemini (Google) como ferramenta de apoio para revisão ortográfica, refinamento textual e organização estrutural deste documento,
+sendo todo o conteúdo técnico, relato de experiência e propostas de atuação de minha inteira autoria e responsabilidade.
 
 %==============================================================================
 \backmatter
